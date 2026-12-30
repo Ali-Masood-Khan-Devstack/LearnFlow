@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📚 LearnMate AI
+# 📚 LearnFlow AI   [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/ali-masood-khan-devstack/learnflow?utm_source=readme&utm_medium=badge)
 
 ### *Making Self-Learning Structured, Engaging, and Addictive*
 
@@ -15,7 +15,7 @@
 
 ## 🌟 Overview
 
-**LearnMate AI** is a production-ready, AI-powered learning companion that transforms self-directed education into an engaging, personalized experience. Built with cutting-edge technologies, it combines intelligent content curation, real-time progress tracking, gamification mechanics, and community-driven learning to help users master any skill.
+**LearFlow AI** is a production-ready, AI-powered learning companion that transforms self-directed education into an engaging, personalized experience. Built with cutting-edge technologies, it combines intelligent content curation, real-time progress tracking, gamification mechanics, and community-driven learning to help users master any skill.
 
 Unlike traditional learning platforms, LearnMate adapts to individual learning styles, tracks genuine engagement through behavioral analytics, and leverages advanced AI to generate personalized roadmaps, quizzes, and motivation strategies.
 
@@ -184,39 +184,8 @@ http://localhost:3000
 ```bash
 npm run build
 npm start
-```
 
----
 
-## ⚡ Why Next.js for LearnMate?
 
-* **One Framework, Two Jobs**: Handles both frontend & backend via API routes.
-* **Scalability**: Can easily integrate with external APIs (Gemini, Groq Cloud) and scale with demand.
-* **Speed & SEO**: Server-side rendering ensures instant load times and discoverability.
-* **Developer Productivity**: Built-in routing, hot reloading, and great TypeScript support.
-
----
-
-## 🏆 Vision
-
-LearnMate is not just a tool—it’s a **movement towards rethinking self-learning**. By combining AI-driven personalization, habit formation, gamification, and community support, we want to build the **Duolingo of All Learning**.
-
----
-
-## 👨‍💻 Contributors
-
-* **Varun Aditya**
-* **Dia Arora**
-* **Vishwaradhya S Aiholli**
-* **Rohan Bharadwaj**
-* Open to collaborators & contributors!
-
----
-
-## 📜 License
-
-MIT License – Free to use, modify, and share.
-
----
 
 > ⚡ LearnMate: Turning self-learning into an addictive game powered by AI.
